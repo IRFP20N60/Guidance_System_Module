@@ -1,5 +1,4 @@
-# Guidance_System_Module
-Модуль системы наведения. Изготовлено для МОШ - Предпрофессиональная олимпиада школьников
+# Видео: [https://rutube.ru/video/aa1cf224355f37a4b13e7a03e149f45d/](https://rutube.ru/video/aa1cf224355f37a4b13e7a03e149f45d/)
 
 
 # Оглавление
